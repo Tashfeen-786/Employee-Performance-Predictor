@@ -1,0 +1,16 @@
+grouping,group,support,selection_rate_high,true_high_rate,accuracy,macro_f1,selection_rate_gap
+department,Customer Support,44,0.3182,0.3636,0.6136,0.5562,0.1249
+department,Engineering,92,0.2174,0.2065,0.7826,0.7616,0.0241
+department,Finance,32,0.0938,0.1562,0.8125,0.7417,-0.0995
+department,Human Resources,12,0.0,0.1667,0.75,0.5527,-0.1933
+department,Marketing,58,0.2586,0.2759,0.7759,0.7334,0.0653
+department,Operations,36,0.1944,0.2222,0.7778,0.7587,0.0011
+department,Sales,48,0.2708,0.25,0.7292,0.7345,0.0775
+job_level,L1,86,0.1512,0.1163,0.8023,0.755,-0.0783
+job_level,L2,94,0.2128,0.2553,0.7128,0.6876,-0.0167
+job_level,L3,72,0.2917,0.3056,0.7361,0.7418,0.0622
+job_level,L4,40,0.325,0.35,0.825,0.7949,0.0955
+job_level,L5,30,0.1667,0.2667,0.6667,0.4591,-0.0628
+gender,Female,132,0.2197,0.2348,0.7348,0.7231,0.0673
+gender,Male,181,0.2376,0.2486,0.768,0.7567,0.0852
+gender,Non-binary,4,0.0,0.25,0.75,0.4286,-0.1524

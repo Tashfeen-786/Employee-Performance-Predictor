@@ -1,0 +1,66 @@
+{
+  "predicted_class": "Medium",
+  "probabilities": {
+    "High": 0.0829,
+    "Low": 0.184,
+    "Medium": 0.7331
+  },
+  "local_explanation": {
+    "predicted_class": "Medium",
+    "probability": 0.7331,
+    "up_drivers": [
+      {
+        "feature": "career_progression_ratio",
+        "direction": "decrease",
+        "new_value": 0.27768399288060297,
+        "base_value": 0.49,
+        "delta_probability": 0.0016902342023861205
+      },
+      {
+        "feature": "certifications_count",
+        "direction": "increase",
+        "new_value": 3.402916247865651,
+        "base_value": 2.0,
+        "delta_probability": 6.927811724743993e-05
+      }
+    ],
+    "down_drivers": [
+      {
+        "feature": "delivery_quality_index",
+        "direction": "decrease",
+        "new_value": 0.19839485841301654,
+        "base_value": 0.3678,
+        "delta_probability": -0.08372794932508276
+      },
+      {
+        "feature": "on_time_delivery_rate",
+        "direction": "decrease",
+        "new_value": 0.5932807280092536,
+        "base_value": 0.71,
+        "delta_probability": -0.08056849427082713
+      },
+      {
+        "feature": "manager_score_prev",
+        "direction": "decrease",
+        "new_value": 2.1867615198830817,
+        "base_value": 3.06,
+        "delta_probability": -0.05590489210758476
+      },
+      {
+        "feature": "feedback_composite",
+        "direction": "decrease",
+        "new_value": 1.98750392678254,
+        "base_value": 2.665,
+        "delta_probability": -0.041965919669461504
+      },
+      {
+        "feature": "manager_tenure_years",
+        "direction": "decrease",
+        "new_value": 2.0477030004765227,
+        "base_value": 3.6,
+        "delta_probability": -0.037380785495708446
+      }
+    ],
+    "details": "                     feature direction  ...  base_value  delta_probability\n0                        age  increase  ...     49.0000      -1.148967e-02\n1                        age  decrease  ...     49.0000       1.626088e-03\n2           experience_years  increase  ...     15.2000      -9.257289e-04\n3           experience_years  decrease  ...     15.2000      -2.763501e-02\n4       manager_tenure_years  increase  ...      3.6000       1.257817e-02\n5       manager_tenure_years  decrease  ...      3.6000      -3.738079e-02\n6        avg_task_delay_days  increase  ...      8.0000       2.014522e-03\n7        avg_task_delay_days  decrease  ...      8.0000      -6.067618e-04\n8      on_time_delivery_rate  increase  ...      0.7100       2.721349e-02\n9      on_time_delivery_rate  decrease  ...      0.7100      -8.056849e-02\n10                 bug_count  increase  ...      6.0000      -2.729230e-02\n11                 bug_count  decrease  ...      6.0000      -5.347104e-03\n12         code_review_score  increase  ...      2.5900      -2.930701e-02\n13         code_review_score  decrease  ...      2.5900      -1.946979e-02\n14         qa_defect_density  increase  ...      0.2010      -8.677802e-03\n15         qa_defect_density  decrease  ...      0.2010       4.286743e-04\n16    story_points_completed  increase  ...     33.0000       2.231698e-02\n17    story_points_completed  decrease  ...     33.0000      -3.061438e-02\n18      billable_hours_ratio  increase  ...      0.8130      -8.401813e-03\n19      billable_hours_ratio  decrease  ...      0.8130      -2.672698e-04\n20            training_hours  increase  ...     22.5000      -2.787951e-02\n21            training_hours  decrease  ...     22.5000       8.221444e-03\n22      certifications_count  increase  ...      2.0000       6.927812e-05\n23      certifications_count  decrease  ...      2.0000       2.954791e-04\n24           avg_login_hours  increase  ...      7.3600       5.488066e-03\n25           avg_login_hours  decrease  ...      7.3600      -1.936323e-02\n26       peer_feedback_score  increase  ...      2.2700      -9.365916e-03\n27       peer_feedback_score  decrease  ...      2.2700      -1.649894e-02\n28        manager_score_prev  increase  ...      3.0600      -1.315764e-02\n29        manager_score_prev  decrease  ...      3.0600      -5.590489e-02\n30    salary_percentile_band  increase  ...      0.7190       7.293695e-03\n31    salary_percentile_band  decrease  ...      0.7190      -1.134005e-02\n32        feedback_composite  increase  ...      2.6650      -1.228769e-02\n33        feedback_composite  decrease  ...      2.6650      -4.196592e-02\n34    delivery_quality_index  increase  ...      0.3678      -2.671606e-02\n35    delivery_quality_index  decrease  ...      0.3678      -8.372795e-02\n36            workload_index  increase  ...      6.3330       3.253762e-03\n37            workload_index  decrease  ...      6.3330      -9.905187e-03\n38          engagement_index  increase  ...      3.5620       5.966317e-03\n39          engagement_index  decrease  ...      3.5620      -8.419571e-03\n40              absence_rate  increase  ...      0.0500       3.972874e-03\n41              absence_rate  decrease  ...      0.0500      -1.110223e-16\n42  career_progression_ratio  increase  ...      0.4900       9.168841e-03\n43  career_progression_ratio  decrease  ...      0.4900       1.690234e-03\n\n[44 rows x 5 columns]"
+  }
+}

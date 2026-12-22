@@ -1,0 +1,209 @@
+{
+  "metrics": {
+    "Logistic Regression (baseline)": {
+      "accuracy": 0.7112,
+      "macro_precision": 0.6956,
+      "macro_recall": 0.7635,
+      "macro_f1": 0.7127,
+      "weighted_f1": 0.71,
+      "per_class": {
+        "Low": {
+          "precision": 0.5761,
+          "recall": 0.8154,
+          "f1-score": 0.6752,
+          "support": 65.0
+        },
+        "Medium": {
+          "precision": 0.8308,
+          "recall": 0.6034,
+          "f1-score": 0.699,
+          "support": 179.0
+        },
+        "High": {
+          "precision": 0.68,
+          "recall": 0.8718,
+          "f1-score": 0.764,
+          "support": 78.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n        High      0.680     0.872     0.764        78\n         Low      0.576     0.815     0.675        65\n      Medium      0.831     0.603     0.699       179\n\n    accuracy                          0.711       322\n   macro avg      0.696     0.764     0.713       322\nweighted avg      0.743     0.711     0.710       322\n",
+      "confusion_matrix": [
+        [
+          53,
+          12,
+          0
+        ],
+        [
+          39,
+          108,
+          32
+        ],
+        [
+          0,
+          10,
+          68
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Low",
+        "Medium",
+        "High"
+      ]
+    },
+    "Random Forest (tuned)": {
+      "accuracy": 0.7516,
+      "macro_precision": 0.7418,
+      "macro_recall": 0.7311,
+      "macro_f1": 0.736,
+      "weighted_f1": 0.751,
+      "per_class": {
+        "Low": {
+          "precision": 0.7077,
+          "recall": 0.7077,
+          "f1-score": 0.7077,
+          "support": 65.0
+        },
+        "Medium": {
+          "precision": 0.7676,
+          "recall": 0.7933,
+          "f1-score": 0.7802,
+          "support": 179.0
+        },
+        "High": {
+          "precision": 0.75,
+          "recall": 0.6923,
+          "f1-score": 0.72,
+          "support": 78.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n        High      0.750     0.692     0.720        78\n         Low      0.708     0.708     0.708        65\n      Medium      0.768     0.793     0.780       179\n\n    accuracy                          0.752       322\n   macro avg      0.742     0.731     0.736       322\nweighted avg      0.751     0.752     0.751       322\n",
+      "confusion_matrix": [
+        [
+          46,
+          19,
+          0
+        ],
+        [
+          19,
+          142,
+          18
+        ],
+        [
+          0,
+          24,
+          54
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Low",
+        "Medium",
+        "High"
+      ]
+    }
+  },
+  "cv": {
+    "Logistic Regression (baseline)": {
+      "mean": 0.7091775189028372,
+      "std": 0.020111484576077,
+      "folds": [
+        0.7058107360265634,
+        0.6866207157020111,
+        0.7046517208281915,
+        0.701839530332681,
+        0.7469648916247391
+      ]
+    },
+    "Random Forest (tuned)": {
+      "mean": 0.7238474370370089,
+      "std": 0.02260180444048249,
+      "folds": [
+        0.7265884277534763,
+        0.702471725675506,
+        0.7035975296844862,
+        0.721798963957705,
+        0.7647805381138714
+      ],
+      "best_params": {
+        "clf__max_depth": 12,
+        "clf__min_samples_leaf": 3,
+        "clf__n_estimators": 200
+      }
+    }
+  },
+  "best_model_name": "Random Forest (tuned)",
+  "best_macro_f1_test": 0.736,
+  "n_train_rows": 1278,
+  "n_test_rows": 322,
+  "n_train_employees": 639,
+  "n_test_employees": 161,
+  "features_used": [
+    "age",
+    "education",
+    "department",
+    "job_level",
+    "experience_years",
+    "manager_tenure_years",
+    "projects_count",
+    "avg_task_delay_days",
+    "on_time_delivery_rate",
+    "bug_count",
+    "code_review_score",
+    "qa_defect_density",
+    "story_points_completed",
+    "billable_hours_ratio",
+    "training_hours",
+    "certifications_count",
+    "internal_hackathons_participated",
+    "sick_days",
+    "unplanned_absences",
+    "avg_login_hours",
+    "peer_feedback_score",
+    "manager_score_prev",
+    "kudos_count",
+    "promotions_in_2y",
+    "salary_percentile_band",
+    "feedback_composite",
+    "delivery_quality_index",
+    "workload_index",
+    "engagement_index",
+    "absence_rate",
+    "career_progression_ratio"
+  ],
+  "numeric_features": [
+    "age",
+    "experience_years",
+    "manager_tenure_years",
+    "projects_count",
+    "avg_task_delay_days",
+    "on_time_delivery_rate",
+    "bug_count",
+    "code_review_score",
+    "qa_defect_density",
+    "story_points_completed",
+    "billable_hours_ratio",
+    "training_hours",
+    "certifications_count",
+    "internal_hackathons_participated",
+    "sick_days",
+    "unplanned_absences",
+    "avg_login_hours",
+    "peer_feedback_score",
+    "manager_score_prev",
+    "kudos_count",
+    "promotions_in_2y",
+    "salary_percentile_band",
+    "feedback_composite",
+    "delivery_quality_index",
+    "workload_index",
+    "engagement_index",
+    "absence_rate",
+    "career_progression_ratio"
+  ],
+  "categorical_features": [
+    "education",
+    "department",
+    "job_level"
+  ],
+  "training_seconds": 40.22,
+  "quick_mode": false
+}

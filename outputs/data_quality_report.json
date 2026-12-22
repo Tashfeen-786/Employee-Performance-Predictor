@@ -1,0 +1,152 @@
+{
+  "n_rows": 1608,
+  "n_columns": 30,
+  "columns": [
+    "employee_id",
+    "cycle_id",
+    "age",
+    "gender",
+    "education",
+    "department",
+    "job_level",
+    "experience_years",
+    "manager_tenure_years",
+    "projects_count",
+    "avg_task_delay_days",
+    "on_time_delivery_rate",
+    "bug_count",
+    "code_review_score",
+    "qa_defect_density",
+    "story_points_completed",
+    "billable_hours_ratio",
+    "training_hours",
+    "certifications_count",
+    "internal_hackathons_participated",
+    "sick_days",
+    "unplanned_absences",
+    "avg_login_hours",
+    "peer_feedback_score",
+    "manager_score_prev",
+    "kudos_count",
+    "promotions_in_2y",
+    "salary_percentile_band",
+    "label_latent_score",
+    "perf_band_next"
+  ],
+  "missing_values": {
+    "gender": 32,
+    "avg_task_delay_days": 40,
+    "bug_count": 50,
+    "training_hours": 80,
+    "certifications_count": 32,
+    "avg_login_hours": 24,
+    "peer_feedback_score": 81,
+    "manager_score_prev": 56
+  },
+  "missing_pct": {
+    "gender": 1.99,
+    "avg_task_delay_days": 2.49,
+    "bug_count": 3.11,
+    "training_hours": 4.98,
+    "certifications_count": 1.99,
+    "avg_login_hours": 1.49,
+    "peer_feedback_score": 5.04,
+    "manager_score_prev": 3.48
+  },
+  "duplicates": {
+    "exact_duplicate_rows": 8,
+    "duplicate_employee_cycle_pairs": 8
+  },
+  "invalid_values": {
+    "avg_task_delay_days": {
+      "out_of_range_count": 2,
+      "allowed_range": [
+        -10,
+        60
+      ]
+    },
+    "on_time_delivery_rate": {
+      "out_of_range_count": 4,
+      "allowed_range": [
+        0.0,
+        1.0
+      ]
+    },
+    "story_points_completed": {
+      "out_of_range_count": 2,
+      "allowed_range": [
+        0,
+        250
+      ]
+    },
+    "training_hours": {
+      "out_of_range_count": 3,
+      "allowed_range": [
+        0,
+        240
+      ]
+    },
+    "manager_score_prev": {
+      "out_of_range_count": 2,
+      "allowed_range": [
+        0.0,
+        5.0
+      ]
+    }
+  },
+  "categorical_cardinality": {
+    "education": {
+      "unique_values": [
+        "Bachelors",
+        "Masters",
+        "PhD"
+      ],
+      "unexpected_values": []
+    },
+    "department": {
+      "unique_values": [
+        "Customer Support",
+        "Engineering",
+        "Finance",
+        "Human Resources",
+        "Marketing",
+        "Operations",
+        "Sales"
+      ],
+      "unexpected_values": []
+    },
+    "job_level": {
+      "unique_values": [
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5"
+      ],
+      "unexpected_values": []
+    },
+    "gender": {
+      "unique_values": [
+        "Female",
+        "Male",
+        "Non-binary"
+      ],
+      "unexpected_values": []
+    },
+    "perf_band_next": {
+      "unique_values": [
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "unexpected_values": []
+    }
+  },
+  "target_distribution": {
+    "Medium": 933,
+    "High": 352,
+    "Low": 323
+  },
+  "dtype_issues": [],
+  "quality_score_pct": 99.14
+}

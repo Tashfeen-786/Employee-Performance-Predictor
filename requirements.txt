@@ -1,0 +1,22 @@
+# Employee Performance Predictor using Data Analytics
+# Core data-science stack
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+
+# Visualisation
+matplotlib>=3.7
+seaborn>=0.13
+plotly>=5.18
+
+# Web application
+streamlit>=1.31
+
+# Model persistence
+joblib>=1.3
+
+# Testing
+pytest>=8.0
+
+# Automatic screenshot generation (also run: python -m playwright install chromium)
+playwright>=1.40
