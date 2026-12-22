@@ -237,6 +237,25 @@ Tests: `python -m pytest tests/ -q`
 Screenshots (needs `python -m playwright install chromium` once):
 `python scripts/capture_screenshots.py`
 
+## ☁️ Deploy on Render (Free)
+
+The included Streamlit dashboard can be hosted on Render's **Free** web-service plan.
+
+- **Root Directory:** repository root (`.`)
+- **Runtime:** Python 3.12.8 (pinned in `.python-version`)
+- **Build Command:** `pip install -r requirements.txt`
+- **Start Command:** `streamlit run app/streamlit_app.py --server.address 0.0.0.0 --server.port $PORT --server.headless true`
+- **Health Check Path:** `/_stcore/health`
+- **Region:** Singapore
+- **Plan:** Free
+
+Connect this GitHub repository to Render, select the `main` branch, and use the
+settings above. Keep automatic deployment enabled to publish future commits.
+The Free plan may spin down after inactivity, so the first visit after a quiet
+period can take longer to start.
+
+---
+
 ## ⚠️ Limitations (honest disclosure)
 
 * The dataset is **synthetic** — metrics demonstrate the workflow, **not**
