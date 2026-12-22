@@ -267,11 +267,11 @@ def train_and_evaluate(df: pd.DataFrame = None, quick: bool = False,
             plot_confusion_matrix(
                 np.array(metrics[name]["confusion_matrix"]), config.CLASS_ORDER,
                 f"Confusion matrix — {name}",
-                config.GRAPHS_DIR / f"model_confusion_matrix_{key}.png")
-        plot_model_comparison(metrics, config.GRAPHS_DIR / "model_comparison.png")
+                config.GRAPHS_DIR / f"{'18' if key == 'logreg' else '19'}_model_confusion_matrix_{key}.png")
+        plot_model_comparison(metrics, config.GRAPHS_DIR / "17_model_comparison.png")
         plot_cv_comparison(
             {"Logistic Regression": log_cv, "Random Forest": rf_cv},
-            config.GRAPHS_DIR / "model_cv_comparison.png")
+            config.GRAPHS_DIR / "20_model_cv_comparison.png")
 
         save_text(build_evaluation_report(results), config.EVALUATION_REPORT_PATH)
 

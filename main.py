@@ -80,7 +80,7 @@ def step_explain():
     with Timer("Permutation importance"):
         perm = global_permutation_importance(model, X_test, y_test)
     perm.to_csv(config.PERM_IMPORTANCE_PATH, index=False)
-    plot_permutation_importance(perm, config.GRAPHS_DIR / "model_feature_importance.png")
+    plot_permutation_importance(perm, config.GRAPHS_DIR / "21_model_feature_importance.png")
 
     # one worked example of a local explanation
     example = X_test.iloc[[0]]
@@ -103,7 +103,7 @@ def step_fairness():
     audit = run_fairness_audit(test_df, pd.Series(y_pred))
     report_df = audit_report_frame(audit)
     report_df.to_csv(config.FAIRNESS_REPORT_PATH, index=False)
-    plot_selection_rates(audit, config.GRAPHS_DIR / "fairness_selection_rates.png")
+    plot_selection_rates(audit, config.GRAPHS_DIR / "16_fairness_selection_rates.png")
     save_text(fairness_summary_text(audit), config.REPORTS_DIR / "fairness_report.md")
     print(report_df.to_string(index=False))
     print(f"Saved: {config.FAIRNESS_REPORT_PATH}")
